@@ -23,6 +23,7 @@ The main gameloop should probably look like this:
       * cost -> card cost in coins
       * effects -> array which hosts the effects the card has
       * value -> card value in coins
+      * points -> card value in VPs
       * type -> card type in string
   * Card effects
       * discard -> can be int or string "any", denotes how many cards player discards
